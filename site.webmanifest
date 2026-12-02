@@ -1,7 +1,7 @@
 {
   "name": "OperatorAI",
   "short_name": "OperatorAI",
-  "description": "Azərbaycan dilində danışan AI operator: borc xatırlatma, təsdiq, sorğu və satış zəngləri, nəticə CRM-də. Sizin serverinizdə, bir dəfəlik ödənişlə.",
+  "description": "Azərbaycan dilində danışan bot: özü zəng edir, gələn zənglərə cavab verir, saytda və WhatsApp-da yazışır, nəticəni CRM-ə yazır. Sizin serverinizdə.",
   "lang": "az",
   "start_url": "/",
   "scope": "/",

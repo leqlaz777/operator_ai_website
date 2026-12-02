@@ -6,7 +6,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/ru/</loc>
@@ -14,7 +14,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/en/</loc>
@@ -22,7 +22,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/imkanlar/</loc>
@@ -30,7 +30,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/vozmozhnosti/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/features/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/imkanlar/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/ru/vozmozhnosti/</loc>
@@ -38,7 +38,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/vozmozhnosti/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/features/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/imkanlar/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/en/features/</loc>
@@ -46,7 +46,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/vozmozhnosti/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/features/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/imkanlar/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/cagri-merkezi/</loc>
@@ -54,7 +54,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/koll-centr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/call-center/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/cagri-merkezi/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/ru/koll-centr/</loc>
@@ -62,7 +62,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/koll-centr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/call-center/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/cagri-merkezi/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/en/call-center/</loc>
@@ -70,7 +70,127 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/koll-centr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/call-center/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/cagri-merkezi/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/danisan-bot/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/danisan-bot/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/golosovoj-bot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/voice-bot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/danisan-bot/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/ru/golosovoj-bot/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/danisan-bot/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/golosovoj-bot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/voice-bot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/danisan-bot/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/en/voice-bot/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/danisan-bot/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/golosovoj-bot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/voice-bot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/danisan-bot/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/avtomatik-zeng/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/avtomatik-zeng/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/avtoobzvon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/automated-calls/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/avtomatik-zeng/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/ru/avtoobzvon/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/avtomatik-zeng/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/avtoobzvon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/automated-calls/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/avtomatik-zeng/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/en/automated-calls/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/avtomatik-zeng/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/avtoobzvon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/automated-calls/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/avtomatik-zeng/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/cat-bot/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/cat-bot/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/chat-bot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/chatbot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/cat-bot/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/ru/chat-bot/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/cat-bot/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/chat-bot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/chatbot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/cat-bot/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/en/chatbot/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/cat-bot/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/chat-bot/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/chatbot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/cat-bot/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/zenglerin-analizi/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/zenglerin-analizi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/rechevaya-analitika/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/call-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/zenglerin-analizi/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/ru/rechevaya-analitika/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/zenglerin-analizi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/rechevaya-analitika/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/call-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/zenglerin-analizi/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/en/call-analytics/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/zenglerin-analizi/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/rechevaya-analitika/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/call-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/zenglerin-analizi/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/magazalar-ucun/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/magazalar-ucun/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/dlya-magazinov/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/for-retail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/magazalar-ucun/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/ru/dlya-magazinov/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/magazalar-ucun/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/dlya-magazinov/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/for-retail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/magazalar-ucun/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://operatorai.az/en/for-retail/</loc>
+    <xhtml:link rel="alternate" hreflang="az" href="https://operatorai.az/magazalar-ucun/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/dlya-magazinov/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/for-retail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/magazalar-ucun/"/>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/sektorlar/</loc>
@@ -78,7 +198,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/otrasli/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/industries/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/sektorlar/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/ru/otrasli/</loc>
@@ -86,7 +206,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/otrasli/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/industries/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/sektorlar/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/en/industries/</loc>
@@ -94,7 +214,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/otrasli/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/industries/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/sektorlar/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/qiymetler/</loc>
@@ -102,7 +222,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/ceny/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/pricing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/qiymetler/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/ru/ceny/</loc>
@@ -110,7 +230,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/ceny/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/pricing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/qiymetler/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/en/pricing/</loc>
@@ -118,7 +238,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/ceny/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/pricing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/qiymetler/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/inteqrasiya/</loc>
@@ -126,7 +246,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/integraciya/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/integration/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/inteqrasiya/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/ru/integraciya/</loc>
@@ -134,7 +254,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/integraciya/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/integration/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/inteqrasiya/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/en/integration/</loc>
@@ -142,7 +262,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/integraciya/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/integration/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/inteqrasiya/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/tehlukesizlik/</loc>
@@ -150,7 +270,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/bezopasnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/security/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/tehlukesizlik/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/ru/bezopasnost/</loc>
@@ -158,7 +278,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/bezopasnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/security/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/tehlukesizlik/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/en/security/</loc>
@@ -166,7 +286,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/bezopasnost/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/security/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/tehlukesizlik/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/elaqe/</loc>
@@ -174,7 +294,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/kontakty/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/elaqe/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/ru/kontakty/</loc>
@@ -182,7 +302,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/kontakty/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/elaqe/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://operatorai.az/en/contact/</loc>
@@ -190,6 +310,6 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://operatorai.az/ru/kontakty/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://operatorai.az/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://operatorai.az/elaqe/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>

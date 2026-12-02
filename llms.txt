@@ -1,0 +1,53 @@
+# OperatorAI
+
+> Azərbaycan dilində danışan bot: özü zəng edir, gələn zənglərə cavab verir, saytda və WhatsApp-da yazışır, nəticəni CRM-ə yazır. Sizin serverinizdə.
+
+## Azərbaycanca
+
+- [OperatorAI — Azərbaycan dilində danışan bot və AI operator](https://operatorai.az/): Azərbaycan dilində danışan bot: özü zəng edir, gələn zənglərə cavab verir, saytda və WhatsApp-da yazışır, nəticəni CRM-ə yazır. Sizin serverinizdə.
+- [İmkanlar: danışan bot, avtomatik zəng, çat bot](https://operatorai.az/imkanlar/): Canlı səsli dialoq, zəng kampaniyaları, gələn zənglər, saytda çat və WhatsApp, məhsul kataloqu, zənglərin analizi, xərc nəzarəti — hamısı bir paneldə.
+- [AI çağrı mərkəzi: gələn zənglərə 24/7 cavab](https://operatorai.az/cagri-merkezi/): İş saatından sonra, həftəsonu və növbə dolanda gələn zəngə AI operator cavab verir: bilik bazasından cavab, şöbəyə köçürmə, geri zəng üçün qeyd.
+- [Danışan bot — Azərbaycan dilində səsli AI bot](https://operatorai.az/danisan-bot/): Azərbaycan dilində danışan bot: müştəriyə özü zəng edir, gələn zəngə cavab verir, sualı bilik bazanızdan cavablayır və nəticəni CRM-ə yazır.
+- [Avtomatik zəng sistemi: AI ilə toplu zəng](https://operatorai.az/avtomatik-zeng/): Avtomatik zəng: AI operator Excel və ya CRM siyahısına özü zəng edir, Azərbaycan dilində canlı danışır, vədi, təsdiqi və sorğu cavabını cədvələ yazır.
+- [Çat bot: saytda və WhatsApp-da AI cavab](https://operatorai.az/cat-bot/): Saytınızda və WhatsApp-da Azərbaycan dilində cavab verən çat bot: suallara bilik bazanızdan cavab, səsli mesajı başa düşür, söhbətlər paneldə.
+- [Zənglərin analizi: operatorların keyfiyyət nəzarəti](https://operatorai.az/zenglerin-analizi/): Çağrı mərkəzinizin zəngləri bir siyahıda: dinləyin, yazıya salın, AI ilə analiz edin. Operator və növbə hesabatı, buraxılan zənglərə AI geri zəngi.
+- [Mağazalar üçün AI operator: qiymət, stok, taksit](https://operatorai.az/magazalar-ucun/): Mağazaya zəng edənə AI operator məhsulun qiymətini, endirimini, stokunu və taksitini kataloqdan deyir, satış şöbəsinə köçürür. Kataloq saytdan yenilənir.
+- [Bank, BOKT, mağazalar, sığorta üçün AI zənglər](https://operatorai.az/sektorlar/): Borc xatırlatma, mağazaya gələn qiymət sualları, taksit, polis yenilənməsi və qəbul təsdiqi zənglərini AI operator aparır. Sektorlar üzrə nümunələr.
+- [Qiymətlər: bir dəfəlik ödəniş, limitsiz zəng](https://operatorai.az/qiymetler/): Danışan bot (AI operator) paketləri: Mini 2 900 ₼, Start 5 900 ₼, Biznes 11 900 ₼, Korporativ 21 900 ₼-dan. Bir dəfəlik ödəniş, pilot 990 ₼.
+- [İnteqrasiya: CRM, API, SIP, WhatsApp və Asterisk](https://operatorai.az/inteqrasiya/): CRM zəng sifarişini göndərir, nəticəni avtomatik alır. SIP provayder, Cisco CUCM və Asterisk ilə işləyir; saytda çat, WhatsApp, e-poçt bildirişləri.
+- [Təhlükəsizlik: məlumat sizin serverinizdə qalır](https://operatorai.az/tehlukesizlik/): OperatorAI sizin serverinizdə qurulur: zəng yazıları, transkriptlər və siyahılar sizdə qalır. Rollar, audit jurnalı, imzalı webhook, IP məhdudiyyəti.
+- [Demo zəng istəyin — əlaqə](https://operatorai.az/elaqe/): Nömrənizə AI operatorla demo zəng edək. 3 iş günü ərzində sizin ssenarinizlə demo və yazılı təklif. E-poçt: info@operatorai.az.
+
+## Русский
+
+- [OperatorAI — голосовой бот и ИИ-оператор на азербайджанском](https://operatorai.az/ru/): Голосовой бот на азербайджанском: сам звонит, отвечает на входящие, переписывается на сайте и в WhatsApp, пишет итог в CRM. На вашем сервере.
+- [Возможности: голосовой бот, автообзвон, чат-бот](https://operatorai.az/ru/vozmozhnosti/): Живой голосовой диалог, кампании обзвона, входящие звонки, чат на сайте и WhatsApp, каталог товаров, анализ звонков и контроль расходов — в одной панели.
+- [ИИ-колл-центр: ответ на входящие звонки 24/7](https://operatorai.az/ru/koll-centr/): В нерабочее время, в выходные и при заполненной очереди на входящий звонок отвечает ИИ: ответ по базе знаний, перевод в отдел, заявка на перезвон.
+- [Голосовой бот на азербайджанском языке](https://operatorai.az/ru/golosovoj-bot/): Голосовой бот на азербайджанском: сам звонит клиентам, принимает входящие звонки, отвечает по вашей базе знаний и записывает итог в CRM.
+- [Автообзвон: робот для обзвона на азербайджанском](https://operatorai.az/ru/avtoobzvon/): Автообзвон клиентов: ИИ-оператор сам звонит по списку из Excel или CRM, живо говорит на азербайджанском и записывает обещание, подтверждение и ответы.
+- [Чат-бот для сайта и WhatsApp с ИИ на азербайджанском](https://operatorai.az/ru/chat-bot/): Чат-бот для сайта и WhatsApp на азербайджанском: отвечает по вашей базе знаний, понимает голосовые сообщения, вся переписка в панели.
+- [Речевая аналитика: контроль качества операторов](https://operatorai.az/ru/rechevaya-analitika/): Звонки колл-центра в одном списке: слушайте, расшифровывайте и анализируйте с ИИ. Отчёт по операторам и сменам, перезвон ИИ по пропущенным. Asterisk.
+- [ИИ-оператор для магазинов: цены, наличие, рассрочка](https://operatorai.az/ru/dlya-magazinov/): Звонящему в магазин ИИ-оператор называет цену, скидку, наличие и рассрочку из каталога и переводит в отдел продаж. Каталог обновляется с вашего сайта.
+- [Обзвон для банков, НБКО, магазинов и клиник](https://operatorai.az/ru/otrasli/): ИИ-оператор напоминает о долге и рассрочке, отвечает на вопросы о ценах в магазинах, продлевает полисы и подтверждает записи. Сценарии по отраслям.
+- [Цены: разовый платёж, звонки без лимита](https://operatorai.az/ru/ceny/): Пакеты голосового бота: Mini 2 900 ₼, Start 5 900 ₼, «Бизнес» 11 900 ₼, «Корпоративный» от 21 900 ₼. Разовый платёж, пилот на 30 дней — 990 ₼.
+- [Интеграция: CRM, API, SIP, WhatsApp и Asterisk](https://operatorai.az/ru/integraciya/): CRM передаёт заявки на звонки и получает результаты. Работает с SIP-провайдерами, Cisco CUCM и Asterisk; чат на сайте, WhatsApp, отчёты на почту.
+- [Безопасность: данные остаются на вашем сервере](https://operatorai.az/ru/bezopasnost/): OperatorAI устанавливается на ваш сервер: записи звонков, расшифровки и списки остаются у вас. Роли, журнал действий, подписанные вебхуки, ограничение по IP.
+- [Заказать демо-звонок — контакты](https://operatorai.az/ru/kontakty/): Позвоним на ваш номер с ИИ-оператором. В течение 3 рабочих дней — демо по вашему сценарию и письменное предложение. E-mail: info@operatorai.az.
+
+## English
+
+- [OperatorAI — AI voice bot and phone agent in Azerbaijani](https://operatorai.az/en/): An AI voice bot that speaks Azerbaijani: calls customers, answers incoming calls, chats on your website and WhatsApp, logs results to your CRM.
+- [Features: voice bot, campaigns, chatbot, analytics](https://operatorai.az/en/features/): Live voice conversations, call campaigns, incoming calls, website chat and WhatsApp, product catalog, call analytics and cost control — in one dashboard.
+- [AI call center: answer incoming calls 24/7](https://operatorai.az/en/call-center/): After hours, at weekends and when the queue is full, an AI operator answers incoming calls: knowledge-base answers, department transfers, callback requests.
+- [AI voice bot that speaks Azerbaijani](https://operatorai.az/en/voice-bot/): An AI voice bot that speaks Azerbaijani: calls your customers, answers incoming calls, replies from your knowledge base and logs every result to your CRM.
+- [Automated calls with an AI voice agent](https://operatorai.az/en/automated-calls/): Automated outbound calls: an AI operator dials your Excel or CRM list, talks live in Azerbaijani and logs promises, confirmations and survey answers.
+- [AI chatbot for your website and WhatsApp](https://operatorai.az/en/chatbot/): An AI chatbot for your website and WhatsApp: replies in Azerbaijani from your knowledge base, understands voice notes, keeps every chat in one dashboard.
+- [Call analytics and QA for your call center agents](https://operatorai.az/en/call-analytics/): Your call center’s calls in one list: play, transcribe and analyze them with AI. Reports by agent and shift, AI callbacks for missed calls. Asterisk-ready.
+- [AI voice agent for retail: prices and stock](https://operatorai.az/en/for-retail/): Callers ask your store about a product — the AI quotes price, discount, stock and installments from your catalog and transfers to sales. Syncs from your site.
+- [AI calls for banks, lenders, retail and clinics](https://operatorai.az/en/industries/): The AI operator makes payment reminders, answers store price questions, renews policies, confirms appointments and runs surveys. Scenarios by industry.
+- [Pricing: one-time payment, unlimited calls](https://operatorai.az/en/pricing/): AI voice bot packages: Mini 2,900 AZN, Start 5,900 AZN, Business 11,900 AZN, Corporate from 21,900 AZN. One-time payment, 30-day pilot: 990 AZN.
+- [Integration: CRM, API, SIP, WhatsApp and Asterisk](https://operatorai.az/en/integration/): Your CRM sends call requests and gets results back. Works with SIP providers, Cisco CUCM and Asterisk; website chat, WhatsApp and email reports.
+- [Security: an on-premise AI voice agent](https://operatorai.az/en/security/): OperatorAI is installed on your server: call recordings, transcripts and lists stay with you. Roles, an audit log, signed webhooks and IP restrictions.
+- [Book a demo call](https://operatorai.az/en/contact/): Let us call your number with the AI operator. Within 3 business days: a demo with your scenario and a written proposal. Email: info@operatorai.az.
+
+Əlaqə: info@operatorai.az
